@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maevecalicut.github.io/sitemap.xml
