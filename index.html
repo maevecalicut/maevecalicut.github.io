@@ -118,7 +118,7 @@ picture{display:contents}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
 .pics{position:relative;padding-bottom:13%}
 .pics>.frame{width:100%;aspect-ratio:1.42;border-radius:46% 0 0 0/62% 0 0 0}
-.pics iframe{position:absolute;left:-8px;bottom:0;width:37%;aspect-ratio:1.25;border:8px solid var(--cream);background:var(--plaster)}
+.pics .map{position:absolute;left:-8px;bottom:0;width:37%;aspect-ratio:1.25;border:8px solid var(--cream);background:var(--plaster)}
 
 /* close */
 footer{position:relative;overflow:hidden;color:var(--cream);background:linear-gradient(115deg,var(--green),#3d4f3a 60%,var(--deep));border-radius:min(24vw,340px) 0 0 0;margin-left:clamp(0px,8vw,160px);padding:clamp(56px,7vw,110px) var(--pad) 34px clamp(44px,11vw,210px)}
@@ -178,7 +178,7 @@ header.stuck .prog{opacity:1}header.stuck .m{height:40px}header.stuck .w{height:
 .js .arch.in .bg{clip-path:inset(0)}.js .arch.in .stack{opacity:1;transform:none}.js .arch.in .pick{opacity:1}
 .js .menu>svg path{stroke-dasharray:1;stroke-dashoffset:1;fill-opacity:0;transition:stroke-dashoffset 2.6s ease-in-out,fill-opacity 1.4s 1.7s}.js .menu.in>svg path{stroke-dashoffset:0;fill-opacity:1}
 .js .menu li:not(.in){opacity:0;transform:translateX(24px)}.js .menu li{transition:opacity .6s,transform .7s cubic-bezier(.15,.8,.2,1),padding .35s,color .35s}
-.js .pics iframe{opacity:0;transform:translateY(30px);transition:.9s .8s}.js .pics.in iframe{opacity:1;transform:none}
+.js .pics .map{opacity:0;transform:translateY(30px);transition:.9s .8s}.js .pics.in .map{opacity:1;transform:none}
 
 /* v4 */
 .hero::before{background:linear-gradient(90deg,rgb(29 39 29/.6),transparent 46%),linear-gradient(rgb(29 39 29/.5),transparent 20%)}
@@ -225,6 +225,7 @@ dialog::backdrop{background:rgb(20 28 20/.74)}
 .js main h2.in{background:linear-gradient(100deg,currentColor 42%,#c9a05a 50%,currentColor 58%) 100% 0/280% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:foil 1.9s .5s ease-in-out both}
 @keyframes foil{from{background-position:100% 0}to{background-position:0 0}}
 
+.map{display:block;overflow:hidden;text-decoration:none}.map img{width:100%;height:100%;object-fit:cover}.map span{position:absolute;left:10px;bottom:10px;padding:7px 15px;border-radius:40px;background:var(--deep);color:var(--cream);font-weight:600;font-size:14px}
 /* burgundy accents */
 :root{--wine:#5c1526;--wine2:#7b2338;--winedeep:#350a15}
 .strip{background:var(--wine)}
@@ -308,7 +309,7 @@ dialog::backdrop{background:rgb(20 28 20/.74)}
  .visit{display:block;padding:74px 20px 84px}
  .visit address{font-size:18px;margin:18px 0 24px}.acts{justify-content:center}.acts .btn{min-height:54px;padding:0 32px}
  .pics{padding:0;margin-top:40px}.pics>.frame{aspect-ratio:.88;border-radius:50vw 50vw 0 0}.pics>.frame img{object-position:84% 50%}
- .pics iframe{position:static;display:block;width:100%;border:0;margin-top:10px;aspect-ratio:1.35;border-radius:0 0 26px 26px}
+ .pics .map{position:relative;left:0;display:block;width:100%;border:0;margin-top:10px;aspect-ratio:1.35;border-radius:0 0 26px 26px}
  /* close */
  footer{margin:0;padding:92px 24px max(34px,env(safe-area-inset-bottom));border-radius:50% 50% 0 0/76px 76px 0 0}
  footer h2{margin:0 auto 26px;max-width:9em}footer .btn{min-height:54px}
@@ -412,7 +413,7 @@ dialog::backdrop{background:rgb(20 28 20/.74)}
  <div><h2 data-r>Find us opposite the BSNL office</h2>
   <address>MAEVE Apparels & Salon<br>Wayanad Road, Kunnamangalam<br>Kozhikode, Kerala 673571</address>
   <div class="acts"><a class="btn dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Maeve+Apparels%2C+Wayanad+Road%2C+Kunnamangalam&amp;destination_place_id=ChIJ55uQJp1dpjsRSlbbdPUl1lM" target="_blank" rel="noopener">Get directions <svg><use href="#go"/></svg></a></div></div>
- <div class="pics"><div class="frame" data-r="wipe"><img data-par=".08" src="shop-front.webp" alt="The MAEVE shop front: white ribbed facade, curved wall and glass doors" loading="lazy"></div><iframe title="Map showing MAEVE in Kunnamangalam" loading="lazy" src="https://www.google.com/maps?q=Maeve+Apparels,+Wayanad+Road,+Kunnamangalam&amp;z=16&amp;output=embed"></iframe></div>
+ <div class="pics"><div class="frame" data-r="wipe"><img data-par=".08" src="shop-front.webp" alt="The MAEVE shop front: white ribbed facade, curved wall and glass doors" loading="lazy"></div><a class="map" href="https://www.google.com/maps/dir/?api=1&amp;destination=Maeve+Apparels%2C+Wayanad+Road%2C+Kunnamangalam&amp;destination_place_id=ChIJ55uQJp1dpjsRSlbbdPUl1lM" target="_blank" rel="noopener" aria-label="Open directions to MAEVE in Google Maps"><img src="map.webp" alt="Map: MAEVE on Wayanad Road, Kunnamangalam, opposite the BSNL office" width="1040" height="800" loading="lazy"><span>Open in Google Maps</span></a></div>
 </section>
 </main>
 
